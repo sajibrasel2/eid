@@ -1,0 +1,33 @@
+# Viral Facebook Personality Quiz - .gitignore
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# PHP
+*.log
+
+# Uploaded images (user-generated)
+uploads/*.png
+uploads/*.jpg
+!uploads/.gitkeep
+# Track generated result images
+!uploads/*.png
+!uploads/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ngrok files
+ngrok.exe
+ngrok.zip
+ngrok_latest.zip
+ngrok_log.txt
+ngrok_output.txt
+
+# Git
+*.orig

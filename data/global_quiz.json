@@ -1,0 +1,131 @@
+{
+  "lang": "en",
+  "quiz_title": "🕌 Eid-ul-Adha Personality Test!",
+  "subtitle": "What kind of Eid celebrator are you? Find out with this fun quiz!",
+  "cta_start": "Start Quiz 🚀",
+  "cta_login": "Continue with Facebook",
+  "cta_share": "Share on Facebook 📤",
+  "cta_download": "Download Image ⬇️",
+  "cta_retake": "Play Again 🔄",
+  "sharing_text": "Find out your Eid-ul-Adha personality! Are you a Meat Lover or a Social Butterfly?",
+  "loading_text": "Generating your result...",
+  "questions": [
+    {
+      "q": "What's your favorite Eid activity?",
+      "options": [
+        { "text": "Distributing & cutting meat", "points": 3 },
+        { "text": "Hanging out with friends", "points": 2 },
+        { "text": "Sleeping all day", "points": 1 },
+        { "text": "Taking photos & posting", "points": 4 }
+      ]
+    },
+    {
+      "q": "What kind of Eid guest are you?",
+      "options": [
+        { "text": "Quick visit to every house", "points": 4 },
+        { "text": "Stay long at one place", "points": 3 },
+        { "text": "Just show up for food", "points": 2 },
+        { "text": "Don't go out at all", "points": 1 }
+      ]
+    },
+    {
+      "q": "What do you do with the meat?",
+      "options": [
+        { "text": "BBQ everything immediately", "points": 3 },
+        { "text": "Freeze it for months", "points": 1 },
+        { "text": "Share with all neighbors", "points": 4 },
+        { "text": "Cook a huge feast", "points": 2 }
+      ]
+    },
+    {
+      "q": "What motivates you on Eid?",
+      "options": [
+        { "text": "Showing off new clothes 😎", "points": 4 },
+        { "text": "Getting Eidi money 💵", "points": 3 },
+        { "text": "Eating delicious food 🍖", "points": 2 },
+        { "text": "Not getting out of bed 😴", "points": 1 }
+      ]
+    },
+    {
+      "q": "Best Eid memory is...",
+      "options": [
+        { "text": "Morning prayer & hugs", "points": 3 },
+        { "text": "Hanging with friends all day", "points": 4 },
+        { "text": "Mom's special biryani", "points": 2 },
+        { "text": "Sleeping through the day", "points": 1 }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "min": 5,
+      "max": 6,
+      "title": "😴 The Sleepy Ghost",
+      "description": "Eid comes and goes but you're still in bed! You only wake up when you smell the biryani.",
+      "hashtag": "#SleepyEid"
+    },
+    {
+      "min": 7,
+      "max": 8,
+      "title": "🍳 The Homebody",
+      "description": "You enjoy a cozy Eid at home — food, family, and a relaxed vibe are perfect for you.",
+      "hashtag": "#HomeEid"
+    },
+    {
+      "min": 9,
+      "max": 10,
+      "title": "🍖 The Meat Lover",
+      "description": "You live for the meat! Your plate is the main event and you know all the best cuts.",
+      "hashtag": "#MeatLover"
+    },
+    {
+      "min": 11,
+      "max": 12,
+      "title": "👨‍🍳 The Feast Master",
+      "description": "You take pride in cooking and preparing the Eid feast — everyone waits for your dishes.",
+      "hashtag": "#FeastMaster"
+    },
+    {
+      "min": 13,
+      "max": 14,
+      "title": "📸 The Instagrammer",
+      "description": "You document every moment — outfits, plates, and group selfies fill your feed.",
+      "hashtag": "#EidVibes"
+    },
+    {
+      "min": 15,
+      "max": 15,
+      "title": "🎉 The Party Starter",
+      "description": "You're the life of the gathering — loud, fun, and always first to suggest games or music.",
+      "hashtag": "#PartyEid"
+    },
+    {
+      "min": 16,
+      "max": 16,
+      "title": "🤝 The Social Butterfly",
+      "description": "You visit many houses and reconnect with everyone — social energy is your superpower.",
+      "hashtag": "#SocialButterfly"
+    },
+    {
+      "min": 17,
+      "max": 17,
+      "title": "🎁 The Gifter",
+      "description": "You enjoy giving — whether it's food, gifts, or warm wishes, you spread joy around.",
+      "hashtag": "#GenerousEid"
+    },
+    {
+      "min": 18,
+      "max": 19,
+      "title": "💵 The Eidi Hunter",
+      "description": "You're strategic about Eidi routes and always say the right salam at the right time.",
+      "hashtag": "#EidiHunter"
+    },
+    {
+      "min": 20,
+      "max": 20,
+      "title": "🏆 The Eid Champion",
+      "description": "You combine everything — energy, generosity, and style. An all-round Eid champion!",
+      "hashtag": "#EidChampion"
+    }
+  ]
+}

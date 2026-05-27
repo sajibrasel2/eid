@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OG Image Generation Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 10px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 4px;
+            border-left: 4px solid #0066cc;
+        }
+        button {
+            background: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 0;
+        }
+        button:hover {
+            background: #0052a3;
+        }
+        .result {
+            margin-top: 15px;
+            padding: 15px;
+            background: #e8f4f8;
+            border-radius: 4px;
+            border: 1px solid #0066cc;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 400px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+        .result.success {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+        .result.error {
+            background: #f8d7da;
+            border-color: #dc3545;
+        }
+        .canvas-preview {
+            max-width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .status {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .status.ok {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .status.loading {
+            background: #fff3cd;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ OG Image Generation Test</h1>
+        
+        <div class="test-section">
+            <h2>1️⃣ Server Configuration Check</h2>
+            <button onclick="checkServer()">Check Server Config</button>
+            <div id="serverResult" class="result"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>2️⃣ GD Library & OG Generation Test</h2>
+            <button onclick="testOGGeneration()">Test OG Generation</button>
+            <div id="ogResult" class="result"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>3️⃣ Full Image Upload Test</h2>
+            <p>This simulates what happens when you click "Share Result"</p>
+            <button onclick="testFullUpload()">Test Full Image Upload</button>
+            <canvas id="testCanvas" class="canvas-preview" width="600" height="600" style="display:none;"></canvas>
+            <div id="uploadResult" class="result"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>4️⃣ Debug Information</h2>
+            <button onclick="showDebugInfo()">Show Debug Info</button>
+            <div id="debugResult" class="result"></div>
+        </div>
+    </div>
+
+    <script>
+        async function checkServer() {
+            const resultDiv = document.getElementById('serverResult');
+            resultDiv.innerHTML = '<div class="status loading">Checking server configuration...</div>';
+
+            try {
+                const response = await fetch('test_og_generation.php');
+                const data = await response.json();
+                
+                resultDiv.innerHTML = '<div class="status ' + (data.gd_available ? 'ok' : 'error') + '">' +
+                    'GD Available: ' + (data.gd_available ? '✓ YES' : '✗ NO') + '</div>' +
+                    '<div class="result">' + JSON.stringify(data, null, 2) + '</div>';
+            } catch (e) {
+                resultDiv.innerHTML = '<div class="result error">Error: ' + e.message + '</div>';
+            }
+        }
+
+        async function testOGGeneration() {
+            const resultDiv = document.getElementById('ogResult');
+            resultDiv.innerHTML = '<div class="status loading">Testing OG generation...</div>';
+
+            try {
+                const response = await fetch('test_og_generation.php');
+                const data = await response.json();
+                
+                const isSuccess = data.overall === 'SUCCESS - OG generation is working!';
+                resultDiv.innerHTML = '<div class="status ' + (isSuccess ? 'ok' : 'error') + '">' +
+                    (isSuccess ? '✓ OG Generation Works!' : '✗ OG Generation Failed') + '</div>' +
+                    '<div class="result">' + JSON.stringify(data, null, 2) + '</div>';
+            } catch (e) {
+                resultDiv.innerHTML = '<div class="result error">Error: ' + e.message + '</div>';
+            }
+        }
+
+        async function testFullUpload() {
+            const resultDiv = document.getElementById('uploadResult');
+            resultDiv.innerHTML = '<div class="status loading">Creating test image and uploading...</div>';
+
+            try {
+                // Create a test canvas
+                const canvas = document.getElementById('testCanvas');
+                const ctx = canvas.getContext('2d');
+                
+                // Draw a simple test image
+                const gradient = ctx.createLinearGradient(0, 0, 600, 600);
+                gradient.addColorStop(0, '#0066cc');
+                gradient.addColorStop(1, '#0052a3');
+                ctx.fillStyle = gradient;
+                ctx.fillRect(0, 0, 600, 600);
+                
+                ctx.fillStyle = 'white';
+                ctx.font = 'bold 30px Arial';
+                ctx.textAlign = 'center';
+                ctx.fillText('OG Image Test', 300, 280);
+                ctx.fillText('Upload Test', 300, 320);
+                
+                // Convert to blob and upload
+                canvas.toBlob(async (blob) => {
+                    const formData = new FormData();
+                    formData.append('image', blob, 'test.jpg');
+                    
+                    const response = await fetch('includes/save_image.php', {
+                        method: 'POST',
+                        body: formData
+                    });
+                    
+                    const data = await response.json();
+                    
+                    const isSuccess = data.og_generated;
+                    let html = '<div class="status ' + (isSuccess ? 'ok' : 'error') + '">' +
+                        (isSuccess ? '✓ OG Image Generated!' : '⚠️ OG Generation Failed') + '</div>';
+                    
+                    if (data.og_generation_error) {
+                        html += '<div style="padding: 10px; background: #f8d7da; border-radius: 4px; margin-top: 10px;">Error: ' + 
+                                data.og_generation_error + '</div>';
+                    }
+                    
+                    html += '<div class="result">' + JSON.stringify(data, null, 2) + '</div>';
+                    
+                    if (data.og_url) {
+                        html += '<p><strong>OG Image URL:</strong> <a href="' + data.og_url + '" target="_blank">' + 
+                                data.og_url + '</a></p>' +
+                                '<img src="' + data.og_url + '" style="max-width: 300px; border: 1px solid #ccc; border-radius: 4px; margin-top: 10px;">';
+                    }
+                    
+                    resultDiv.innerHTML = html;
+                }, 'image/jpeg', 0.85);
+            } catch (e) {
+                resultDiv.innerHTML = '<div class="result error">Error: ' + e.message + '</div>';
+            }
+        }
+
+        function showDebugInfo() {
+            const resultDiv = document.getElementById('debugResult');
+            
+            const info = {
+                'Browser': navigator.userAgent,
+                'Current URL': window.location.href,
+                'LocalStorage Available': typeof(Storage) !== 'undefined',
+                'Canvas Support': !!document.createElement('canvas').getContext,
+                'FormData Support': typeof FormData !== 'undefined',
+                'Fetch Support': typeof fetch !== 'undefined'
+            };
+            
+            resultDiv.innerHTML = '<div class="result">' + JSON.stringify(info, null, 2) + '</div>';
+        }
+    </script>
+</body>
+</html>

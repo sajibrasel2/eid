@@ -1,0 +1,35 @@
+# Route eid-quiz app entrypoints into the accessible app subfolder
+DirectoryIndex app/index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /eid-quiz/
+
+    # Route root-level entrypoints into the app subfolder
+    RewriteRule ^(index|share|facebook_share_proxy|facebook_share_tester|test_facebook_access)\.php$ app/$1.php [L]
+
+    # Load the app when the directory itself is requested
+    RewriteRule ^$ app/ [L]
+</IfModule>
+
+# Allow all methods for share pages
+<Files "share.php">
+    Require all granted
+    Allow from all
+    Deny from none
+</Files>
+
+<Files "facebook_share_proxy.php">
+    Require all granted
+    Allow from all
+    Deny from none
+</Files>
+
+# Ensure proper headers for social media crawlers
+<IfModule mod_headers.c>
+    # Allow Facebook crawler (and all bots) to access
+    Header always set X-Robots-Tag "index, follow"
+    Header always set X-UA-Compatible "IE=edge"
+</IfModule>
+Options -Indexes
+DirectoryIndex index.php

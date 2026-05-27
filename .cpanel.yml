@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - rm -rf /home/techandc/public_html/eid-quiz
+    - mkdir -p /home/techandc/public_html/eid-quiz
+    - cp -r assets data includes index.php uploads share.php /home/techandc/public_html/eid-quiz/

@@ -1,0 +1,73 @@
+{
+  "lang": "en",
+  "country_name": "UK",
+  "country_flag": "🇬🇧",
+  "quiz_title": "🎄 Blimey, What Kind of Christmas Wally Are YOU?",
+  "subtitle": "Answer 5 questions and discover your true Christmas personality — then tag your mates so you can all have a laugh! 🇬🇧",
+  "cta_start": "Right then, let's go 🚀",
+  "cta_login": "Continue with Facebook",
+  "cta_share": "Tag Your Mates 😂",
+  "cta_download": "Save Your Result ⬇️",
+  "cta_retake": "Have Another Go 🔄",
+  "sharing_text": "Come see my Christmas personality, you absolute legend! What's yours? 🤣",
+  "loading_text": "Fetching your result... put the kettle on...",
+  "questions": [
+    {
+      "q": "Christmas morning — what's your ritual?",
+      "options": [
+        { "text": "Up at 5am — presents can't open themselves! 🎁", "points": 4 },
+        { "text": "Lie-in till the Queen's speech is nearly on", "points": 2 },
+        { "text": "Crackers, Bucks Fizz, then presents in order", "points": 3 },
+        { "text": "What morning? I went to bed at 4am. Leave me alone 😴", "points": 1 }
+      ]
+    },
+    {
+      "q": "Christmas dinner — what's your tactic?",
+      "options": [
+        { "text": "Pile it HIGH — turkey, roasties, pigs in blankets, the lot!", "points": 4 },
+        { "text": "Polite portions — save room for pudding", "points": 3 },
+        { "text": "Just the pigs in blankets. I'm a simple person", "points": 2 },
+        { "text": "Fork in one hand, napkin as a bib, full commitment", "points": 1 }
+      ]
+    },
+    {
+      "q": "How many mince pies have you had by December 25th?",
+      "options": [
+        { "text": "Lost count at 30 — no regrets, they're banging!", "points": 4 },
+        { "text": "One a day with me cuppa — civilised", "points": 3 },
+        { "text": "None — I'm all about the Yule log, mate", "points": 2 },
+        { "text": "Mince pies? Revolting. I'm a Christmas pudding purist", "points": 1 }
+      ]
+    },
+    {
+      "q": "Boxing Day — you're...",
+      "options": [
+        { "text": "Shopping at 5am! THE SALES AWAIT! 🛍️", "points": 4 },
+        { "text": "Eating cold turkey sandwiches on the sofa. Bliss", "points": 2 },
+        { "text": "Visiting relatives. Three stops minimum", "points": 3 },
+        { "text": "Still in bed. Christmas was yesterday. I'm done.", "points": 1 }
+      ]
+    },
+    {
+      "q": "Your Christmas superpower is...",
+      "options": [
+        { "text": "Finishing the entire cheese board by yourself", "points": 3 },
+        { "text": "Being at THREE different Christmas dinners in one day", "points": 4 },
+        { "text": "Wrapping presents that look like professional jobs", "points": 2 },
+        { "text": "Falling asleep before the Queen's speech even ends", "points": 1 }
+      ]
+    }
+  ],
+  "results": [
+      { "min": 5, "max": 6, "title": "😴 The Sofa Snoozer", "description": "You nap through half the day and still call it a successful Christmas.", "hashtag": "#SofaSnoozer" },
+      { "min": 7, "max": 8, "title": "😌 The Chill Lounger", "description": "Low energy, high comfort — you enjoy the calm family vibes.", "hashtag": "#ChillLounger" },
+      { "min": 9, "max": 10, "title": "🍗 The Gravy Addict", "description": "All about the roast and the gravy — seconds and thirds welcome.", "hashtag": "#GravyAddict" },
+      { "min": 11, "max": 12, "title": "🍰 The Dessert Devotee", "description": "Pudding is your highlight; pie, trifle, and mince pies are essential.", "hashtag": "#DessertDevotee" },
+      { "min": 13, "max": 14, "title": "📸 The Story Poster", "description": "If it's not on your story, did it even happen? You document everything.", "hashtag": "#StoryPoster" },
+      { "min": 15, "max": 15, "title": "🏃 The Social Sprinter", "description": "You dash between houses and events — always on the move.", "hashtag": "#SocialSprinter" },
+      { "min": 16, "max": 16, "title": "🎉 The Party Starter", "description": "You bring the fun and keep the spirits high all day long.", "hashtag": "#PartyStarter" },
+      { "min": 17, "max": 17, "title": "🎁 The Gifter", "description": "Your presents are thoughtful and perfectly wrapped — you planned ahead.", "hashtag": "#Gifter" },
+      { "min": 18, "max": 19, "title": "🧭 The Multi-Stop Veteran", "description": "You've perfected the route to visit multiple families without missing a beat.", "hashtag": "#MultiStop" },
+      { "min": 20, "max": 20, "title": "🏆 The Holiday Pro", "description": "Organised, generous, and energetic — you nail the holiday like a pro.", "hashtag": "#HolidayPro" }
+  ]
+}

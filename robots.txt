@@ -1,0 +1,8 @@
+User-agent: *
+Disallow:
+
+# Allow Facebook crawler explicitly (user-agent may vary)
+User-agent: facebookexternalhit/1.1
+Disallow:
+User-agent: facebookexternalhit/1.0
+Disallow:

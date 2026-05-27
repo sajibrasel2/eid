@@ -1,0 +1,74 @@
+{
+  "lang": "en",
+  "country_name": "USA",
+  "country_flag": "🇺🇸",
+  "quiz_title": "🦃 What Type of Holiday Mess Are YOU?",
+  "subtitle": "Answer 5 questions and discover the hilarious truth about your holiday personality! Tag your friends and roast them! 🔥",
+  "cta_start": "Let's Go 🚀",
+  "cta_login": "Continue with Facebook",
+  "cta_share": "Tag Your Friends 😂",
+  "cta_download": "Save Your Roast ⬇️",
+  "cta_retake": "Do it Again 🔄",
+  "sharing_text": "Check out my holiday personality roast! What's yours? I dare you to share 🤣",
+  "loading_text": "Baking your result... patience, grasshopper...",
+  "questions": [
+    {
+      "q": "Black Friday — what's your move?",
+      "options": [
+        { "text": "Camp outside Best Buy at 2am — no sleep, only deals! 💪", "points": 4 },
+        { "text": "Shop online from bed in my PJs ☕", "points": 3 },
+        { "text": "Avoid the chaos entirely — I value my sanity", "points": 1 },
+        { "text": "Go for the memes and people-watching 📸", "points": 2 }
+      ]
+    },
+    {
+      "q": "Thanksgiving dinner — what's your strategy?",
+      "options": [
+        { "text": "Stuff my face until my pants file a divorce", "points": 4 },
+        { "text": "Small portions of everything — I'm a professional", "points": 3 },
+        { "text": "Just pie. Nothing but pie. Pie is life 🥧", "points": 2 },
+        { "text": "Take a nap before the main course even arrives 😴", "points": 1 }
+      ]
+    },
+    {
+      "q": "Christmas presents — what's your approach?",
+      "options": [
+        { "text": "Shake every box under the tree starting December 1st!", "points": 3 },
+        { "text": "Wait patiently like a normal human (liar)", "points": 2 },
+        { "text": "Buy gifts on Dec 24th at 11pm — panic mode!", "points": 4 },
+        { "text": "Re-gift last year's candles and call it a day 🕯️", "points": 1 }
+      ]
+    },
+    {
+      "q": "Your holiday party style is...",
+      "options": [
+        { "text": "Life of the party — dancing on tables by 9pm 🕺", "points": 4 },
+        { "text": "Standing by the snack table, minimal socializing", "points": 2 },
+        { "text": "Networking — who's here that can get me a job?", "points": 3 },
+        { "text": "Didn't come. I'm at home. In bed. Alone. Happy. 😴", "points": 1 }
+      ]
+    },
+    {
+      "q": "Your holiday superpower would be...",
+      "options": [
+        { "text": "Eating non-stop without gaining a single pound", "points": 3 },
+        { "text": "Being at 5 parties in one night — teleportation!", "points": 4 },
+        { "text": "Finding the PERFECT gift for everyone on your list", "points": 2 },
+        { "text": "Sleeping through fireworks, screaming kids, and Aunt Karen", "points": 1 }
+      ]
+    }
+  ],
+  "results": [
+  "results": [
+    { "min": 5, "max": 6, "title": "😴 The Nap Specialist", "description": "You prioritize naps — holiday = couch + blanket + zero shame.", "hashtag": "#NapSpecialist" },
+    { "min": 7, "max": 8, "title": "😌 The Cozy Lounger", "description": "Low-key vibes, hot cocoa, and comfort are your holiday mood.", "hashtag": "#CozyLounger" },
+    { "min": 9, "max": 10, "title": "🍗 The Turkey Devotee", "description": "Turkey, gravy, and stuffing — that's the dream meal plan.", "hashtag": "#TurkeyDevotee" },
+    { "min": 11, "max": 12, "title": "🥧 The Pie Enthusiast", "description": "Pie-focused — you judge holidays by their dessert selection.", "hashtag": "#PieEnthusiast" },
+    { "min": 13, "max": 14, "title": "📸 The Storyteller", "description": "Document everything — your feed is the holiday highlight reel.", "hashtag": "#Storyteller" },
+    { "min": 15, "max": 15, "title": "🏃 The Event Hopper", "description": "You attend multiple gatherings and keep the party rolling.", "hashtag": "#EventHopper" },
+    { "min": 16, "max": 16, "title": "🎉 The Party Catalyst", "description": "You kick off the fun and keep energy high all night.", "hashtag": "#PartyCatalyst" },
+    { "min": 17, "max": 17, "title": "🎁 The Thoughtful Gifter", "description": "Gifts are on point — you plan and execute with care.", "hashtag": "#ThoughtfulGifter" },
+    { "min": 18, "max": 19, "title": "🧭 The Route Master", "description": "You map out stops like a pro to catch every family event.", "hashtag": "#RouteMaster" },
+    { "min": 20, "max": 20, "title": "🏆 The Holiday Maestro", "description": "Organized, generous, and joyful — you own the holiday season.", "hashtag": "#HolidayMaestro" }
+  ]
+}
